@@ -86,7 +86,7 @@ Each transaction generates a **unique transaction ID** stored in the database.
 ### Steps
 1. **Clone the repository**
    ```sh
-   git clone https://github.com/neasher1/quickpay-react.git
+   git clone https://github.com/bananty-7/quickpay-react.git
    cd quickpay
    ```
 
@@ -173,8 +173,4 @@ JWT_SECRET=your_jwt_secret
 ---
 
 
-### Contributors
 
-- **[Neasher Ahmed]** - Developer
-
-For any queries, contact **neasher75@gmail.com**.
